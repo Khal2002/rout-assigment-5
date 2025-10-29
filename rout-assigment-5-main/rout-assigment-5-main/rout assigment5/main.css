@@ -1,0 +1,818 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "IBM Plex Sans Arabic";
+
+}
+:root {
+  --main-color: #f9fafb;
+  --block-color: #ffffff;
+  --border-color: #edeef0;
+  --font-h1: 1.875rem;
+  --border: 1px solid #DDDDDD;
+  
+  --box-shadw: 0 0 .3125rem #DDDDDD;
+}
+h1 {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  display: flex;
+  gap: 1.25rem;
+  width: 100%;
+  
+  background-color: var(--main-color);
+}
+.side_bar {
+  margin: auto;
+  position: fixed;
+  z-index: 100;
+  height: 100vh;
+  width: 18.75rem;
+  background-color: var(--block-color);
+  overflow: scroll;
+}
+.side_bar_content {
+  margin: auto;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.25rem;
+  align-items: center;
+}
+.side_bar_content_text {
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 0.625rem;
+  align-items: center;
+}
+.side_bar_content_text h1 {
+  font-size: var(--font-h1);
+}
+.coins {
+  background-color: #304dee;
+  box-shadow: 0.1875rem 0.1875rem 0.9375rem #304dee;
+  padding: 0.9375rem;
+  display: block;
+  border-radius: 0.625rem;
+  width: 4.375rem;
+}
+.upper_ul ul {
+  width: 100%;
+  list-style: none;
+  font-weight: 500;
+}
+.upper_ul li {
+  margin: 1.25rem;
+  width: 100%;
+}
+.upper_ul ul li a {
+  display: flex;
+  padding: 0.625rem;
+  justify-content: flex-start;
+
+  gap: 1rem;
+  transition: 0.3s;
+  align-items: center;
+  text-decoration: none;
+  color: #4a5565;
+}
+.upper_ul ul li a:hover {
+  background-color: #f9fafb;
+  border-radius: 0.625rem;
+}
+.upper_ul img {
+  width: 2.5rem;
+}
+.activ {
+  border-radius: 0.625rem;
+
+  background-color: #eff6ff;
+}
+.activ span {
+  color: #304dee;
+}
+.lower_ul {
+  width: 90%;
+}
+.lower_ul_text {
+  font-size: 18px;
+  font-weight: 500;
+  text-align: center;
+}
+.lower_ul ul {
+  list-style: none;
+  width: 100%;
+}
+.lower_ul ul li {
+  padding: 0 0.9375rem;
+  margin: 1.25rem;
+}
+.lower_ul ul li a {
+  text-decoration: none;
+  display: flex;
+  color: #4a5565;
+  font-size: 1rem;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 0.625rem;
+  font-weight: 500;
+  gap: 1rem;
+  transition: 0.3s;
+  align-items: center;
+}
+.lower_ul ul li a:hover {
+  transform: scale(1.1);
+  background-color: var(--main-color);
+  border-radius: 0.625rem;
+}
+.lower_ul img {
+  width: 2.5rem;
+}
+.send {
+  background-color: #dbe8fc;
+  border-radius: 0.625rem;
+  padding: 0.625rem;
+}
+.pluse {
+  border-radius: 0.625rem;
+  padding: 0.625rem;
+  background-color: #d4f3e1;
+}
+.receipt {
+  background-color: #efe0fc;
+  border-radius: 0.625rem;
+  padding: 0.625rem;
+}
+.curve {
+  background-color: #fbe4d4;
+  border-radius: 0.625rem;
+  padding: 0.625rem;
+}
+.main {
+  flex: 1;
+   margin-right: 20rem;
+   padding: 1.25rem;
+
+  
+}
+.nav_bar {
+  position: relative;
+  display: flex;
+  background-color: #FEFFFF;
+  border: 1px solid #DDDDDD;
+  width: 90%;
+  padding: 1.25rem;
+  border-radius: 1.25rem ;
+  justify-content: space-between;
+}
+.nav_bar_right{
+  display: flex;
+  justify-content:flex-start;
+  align-items: center;
+  width: 50%;
+}
+
+
+.main img {
+  width: 2.5rem;
+}
+.nav_bar_right img{
+  
+   background-color: #304dee;
+  width: 3rem;
+  margin-left: .3125rem ;
+  padding: .3125rem;
+  border-radius: .625rem;
+  
+  color: #ffffff;
+ 
+}
+.status{
+  background-color: #F0FDF4;
+  border-radius: .3125rem;
+  position:absolute;
+  color:green;
+  right: 15%;
+  padding: .625rem;
+}
+.nav_bar_right span::after{
+  content: '';
+  background-color: #62DE93;
+  color: #304dee;
+  width: .625rem;
+  position: absolute;
+  border-radius: 50%;
+  top: 45%;
+  left: 90%;
+  height: .625rem;
+}
+.nav_bar_left{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .625rem;
+
+}
+.notification{
+  position: relative;
+}
+.notification::after{
+  content: '2';
+  background-color: red;
+  border-radius: 50%;
+  width: 1.25rem;
+  height: 20px;
+  color: #ffffff;
+  text-align: center;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.nav_bar_left_imges{
+  display: flex;
+  gap: .625rem;
+}
+.search{
+  border-radius: .625rem;
+  padding: .625rem;
+  border: var(--border);
+  
+}
+.notification{
+  border-radius: .625rem;
+  padding: .3125rem;
+  border: var(--border);
+}
+.nav_bar_left_imges img{
+  width: 2.1875rem;
+}
+.owner{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .625rem;
+  padding: .625rem;
+  border-radius: 1.25rem;
+  border: var(--border);
+}
+.owner img{
+  border-radius: .625rem;
+}
+.income{
+  margin: 20px 0;
+  width: 90%;
+}
+
+.income_contents{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: .625rem;
+  justify-content: center;
+  align-items: center;
+}
+.income_content{
+  border: var(--border);
+  border-radius: .625rem;
+  padding: 1.25rem;
+  box-shadow:var(--box-shadw);
+}
+.income_content span{
+  color: #1F8344;
+}
+.income_content span img{
+  rotate: 180deg;
+  width: .9375rem;
+
+}
+.negative:has(.negative){
+  transform: rotate(180deg);
+}
+.cards{
+  display: grid;
+  grid-template-columns: repeat(12,1fr);
+  grid-template-rows: repeat(4,1fr);
+  grid-template-areas:  "activity activity activity activity table table table table table table table table"
+                        "bill bill bill bill table table table table table table table table "
+                         "sattelment sattelment sattelment sattelment accounts accounts accounts accounts visa visa visa visa"
+                        "sattelment sattelment sattelment sattelment expense expense expense expense visa visa visa visa";
+  gap: .625rem;                      
+  width: 90%;
+}
+.activity_card{
+  grid-area: activity;
+  padding: 1.25rem;
+  border: var(--border);
+  box-shadow: var(--box-shadw);
+  border-radius: .9375rem;
+
+}
+.activity_card h3{
+  margin-bottom: 1.25rem;
+}
+.activity_card_blocks{
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.block{
+  background-color: #EFF6FF;
+  padding: .9375rem;
+  border-radius: .9375rem;
+  border-left: 3px solid #2B7FFF;
+  position: relative;
+}
+.block h4{
+  font-size: .9375rem;
+}
+.block p{
+  font-size: .75rem;
+}
+.block span{
+  display:flex;
+  align-items: center;
+}
+.block span img{
+  background-color:#DBEAFE;
+  padding: .75rem;
+  border-radius: 50%;
+  margin-left: .3125rem;
+}
+.duration{
+  margin: .9375rem 3.125rem;
+}
+.activity_card_block2{
+  border-left:3px solid #00C951 ;
+}
+.activity_card_block1::after{
+  content: 'حساب';
+  position: absolute;
+  width: 1.25rem;
+  color: #155DFC;
+  height: .3125rem;
+  top: 1.875rem;
+  left: 1.875rem;
+}
+.activity_card_block2::after{
+  content: 'بطاقة';
+  position: absolute;
+  width: 1.25rem;
+  color:#00A661;
+  height: .3125rem;
+  top: 1.875rem;
+  left: 1.875rem;
+}
+.display{
+  color:#155DFC ;
+  text-align: center;
+  margin: 2.5rem;
+  cursor: pointer;
+}
+.bill_cards{
+  grid-area: bill;
+  padding: 1.25rem;
+  background-color: #F9FAFB;
+  border: var(--border);
+  border-radius: 1.25rem;
+  box-shadow: var(--box-shadw);
+  
+}
+.bill_cards_text{
+  display: flex;
+  justify-content: space-between;
+}
+.bill_cards_text_middlle{
+  text-align: center;
+  margin: 1.875rem;
+}
+.bill_cards_main{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+ 
+  justify-items: center;
+  gap: 1.25rem;
+  text-align: center;
+}
+.display_all:hover{
+  cursor: pointer;
+  font-weight: 425;
+}
+.bill_card img{
+  padding: .625rem;
+  border-radius: .625rem;
+
+}
+.bill_cards_1 img{
+  background-color:#DBEAFE;
+}
+.bill_cards_2 img{
+  background-color: #FEF9C2;
+}
+.bill_cards_3 img{
+  background-color: #DBFCE7;
+
+}
+.bill_cards_4 img{
+  background-color: #FFE2E2;
+}
+.table{
+  grid-area: table;
+
+  border: var(--border);
+  box-shadow: var(--box-shadw);
+  padding: 1.25rem;
+  text-align: center;
+  border-radius: 1.25rem;
+  overflow: scroll;
+  
+}
+table{
+  width: 100%;
+}
+.table_text{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+.tabel_first_row_cell{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .3125rem;
+} 
+.bc_green{
+  display: flex;
+  background-color: #DBFCE7;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 1.25rem;
+  border: none;
+  
+}
+.tabel_first_row_cell img{
+  border-radius: 50%;
+}
+.main_table p{
+ font-size: .75rem;
+}
+
+table img{
+  width: .9375rem;
+
+}
+tr td{
+  margin: 30px;
+}
+.main_table h4{
+ font-size: .875rem;
+
+}
+.sattelment{
+  grid-area: sattelment;
+  background-color: #FFFFFF;
+  border: var(--border);
+  box-shadow: var(--box-shadw);
+  padding: 1.25rem;
+  border-radius: 1.25rem;
+}
+.sattelment_text{
+  display: flex;
+  justify-content: space-between;
+}
+.sattelment_card{
+  margin: .625rem;
+  padding: .625rem;
+ border: var(--border);
+ border-radius: 1.25rem; 
+}
+.sattelment_card1_header{
+  margin: 1.25rem;
+}
+.sattelment_card1{
+  background-color: #EFF4FF;
+  /* display: none; */
+}
+.sattelment_cards{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.sattelment_card1_footer{
+  margin: 1.25rem auto;
+  width: 95%;
+  right: 1.25rem;
+  position: relative;
+}
+.sattelment_card{
+  width: 100%;
+}
+.sattelment_card1_footer_lower{
+  position: relative;
+  width: 100%;
+  background-color: #E5E7EB;
+  height: .4375rem;
+  border-radius: 1.25rem;
+  /* bottom: -0.5rem; */
+  right: -1.25rem;
+}
+.sattelment_card1_footer_lower::after{
+  content: '';
+  width: 50%;
+  height: 100%;
+  position: absolute;
+  background-color: #546AFF;
+  border-radius: 1.25rem;
+}
+
+.sattelment_card1_footer_upper{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.sattelment_card1_header{
+  display: flex;
+  justify-content: space-between;
+
+}
+.sattelment_card2_header{
+  display: flex;
+  justify-content: space-between;
+
+}
+.sattelment_card2_header_right{
+   display: flex;
+  justify-content: space-between;
+
+}
+.sattelment_card2_header_left{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.span{
+  font-size: .8125rem;
+  background-color: #DCFCE7;
+  padding: .625rem;
+  border-radius: 1.25rem;
+}
+.sattelment_card2_footer_lower{
+  margin: 1.25rem;
+  width: 98%;
+}
+.sattelment_card2_footer_lower::after{
+  width: 20%;
+  background-color: #FF6900;
+}
+.expense_card{
+  grid-area: expense;
+  padding: 1.25rem;
+  border-radius: .9375rem;
+  background-color: #ffffff;
+  border: var(--border);
+}
+.expense_card_header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.expense_card_middel{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 1.875rem;
+  width: 31.25rem;
+  margin: 1.25rem 0;
+}
+#incom{
+  position: relative;
+}
+#incom::after{
+  content: '';
+  width: 1.25rem;
+  height: 1.25rem;
+  position: absolute;
+  background-color: green;
+  right: -1.5625rem;
+}
+#bills{
+  position: relative;
+}
+#bills::after{
+   content: '';
+  width: 1.25rem;
+  height: 1.25rem;
+  position: absolute;
+  background-color: red;
+  right: -1.5625rem;
+}
+.expense_card_bars{
+  display: flex;
+  justify-content: center;
+  align-items:center;
+  height: 100%;
+  /* display: none; */
+}
+.expense_card_bar1{
+  display: flex;
+   justify-content: center;
+   gap: .3125rem;
+  /* align-items: center; */
+  position: relative;
+  width: 100%;
+  margin: 1.25rem 0;
+}
+  .green_bar{
+  height: 6.25rem;
+  width: 1.25rem;
+  background-color: green ;
+}
+.red_bar{
+   height: 2.8125rem;
+  width: 1.25rem;
+  background-color: red ;
+  align-self: flex-end;
+}
+.expense_card_bar1 p{
+  position: absolute;
+  bottom: -1.5625rem;
+}
+.accounts{
+  grid-area: accounts;
+   padding: 1.25rem;
+  border-radius: .9375rem;
+  background-color: #ffffff;
+  border: var(--border);
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  /* align-items: center; */
+}
+.accounts_hedear{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.accounts_details{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.accounts_details_right{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+.accounts_details_right img{
+  background-color: #DBEAFE;
+  border-radius: .625rem;
+}
+.visa_bank{
+  grid-area: visa;
+  padding: 1.25rem;
+  border-radius: .9375rem;
+  background-color: #ffffff;
+  border: var(--border);
+}
+.visa_bank_text{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.visa_bank_cards{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin: 1.25rem 0;
+
+}
+.visa_bank_cards img{
+  width: 5rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .side_bar {
+    display: none;
+    
+  }
+  .container{
+    width: 100%;
+    margin: auto;
+  }
+  .main{
+    width: 100%;
+    margin-right:0 ;
+    padding: 1rem ;
+  }
+  .nav_bar_left{
+    margin-bottom: 3.125rem;
+    justify-content:space-between;
+    flex-direction:row;
+    width: 100%;
+    /* gap: .625rem; */
+  }
+  .nav_bar_left_imges{
+    display:flex;
+    justify-content:space-between;
+    /* display: none; */
+  }
+  .nav_bar_right span::after{
+    top: 44%;
+    right:41%;
+  }
+  .nav_bar{
+    width: 100%;
+    flex-direction: column;
+  }
+  .nav_bar_right{
+    margin-bottom: 1.25rem;
+  }
+  .nav_bar_right_text{
+    min-width: 100%;
+  }
+  .nav_bar_right span{
+    bottom: 15px;
+    width: 90%;
+    right: 2.5%;
+    border-radius: .9375rem;
+    text-align: center;
+    background-color: #DBFCE7;
+    width:95%;
+    
+  }
+  .owner_text{
+    display: none;
+  }
+  .income{
+    width: 100%;
+  }
+  .income_contents{
+    grid-template-columns: repeat(1,1fr);
+  }
+.cards{
+  grid-template-columns: repeat(1,1fr);
+  grid-template-rows: repeat(7,1fr);
+  width: 100%;
+
+  grid-template-areas:"activity "
+                        " table "
+                         "sattelment"
+                        "expense"
+                        "bill"
+                        "accounts"
+                        "visa";
+                                            
+  
+}
+
+  .cards > * {
+    width:64%;
+    /* max-width: 100%;  */
+    /* height: fit-content; */
+    
+  }
+  .expense_card_bar1 p{
+    font-size: .5rem;
+  }
+  .table{
+    font-size: .5rem;
+  }
+  .expense_card_middel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.875rem;
+    /* width: 31.25rem; */
+    position: relative;
+    margin: 1.25rem 0;
+    left: 5rem;
+}
+
+
+}
+
